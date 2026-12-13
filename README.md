@@ -57,6 +57,7 @@ A curated list of OSINT tools and techniques for ethical investigations. Each to
 - [NameChk](https://namechk.com/) - Check username availability
 - [WhatsMyName](https://whatsmyname.app/) - OSINT username lookup
 - [NameCheckup](https://namecheckup.com/) - Social media username finder
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with premium data sources integrated into one platform. Some username checks need no account; full access requires an account and premium data is paid.
 
 ### **People OSINT**
 - [WhitePages](https://www.whitepages.com/) - Public records search
